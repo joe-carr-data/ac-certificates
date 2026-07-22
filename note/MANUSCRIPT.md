@@ -6,8 +6,7 @@ Theorem-6 record validator, terminology, missing reference). New in v3.0: Theore
 certified AC-equivalent to AK(3) — two of the four previously uncertified published claims are
 now unconditional), the exact GS-bottleneck value 19 for MS(3), the ≥ 27 GS-bottleneck floor
 for both MS(2) components (quantified asymmetry), the committed AC-19 membership audit, and an
-independent re-derivation of the bounded component enumerations. Remaining user-decision items
-marked [TODO].**
+independent re-derivation of the bounded component enumerations.**
 
 Joe Carr¹
 *¹ Independent Researcher (joe.carr.data@gmail.com). ORCID 0000-0003-4063-3243. This work
@@ -51,7 +50,7 @@ analyze the public classification table of the "Two-Hump" campaign (Fagan et al.
 σ-merge program of 214 explicit candidate class mergers, and commit a membership audit of
 their AC-19 solved set confirming all six benchmark presentations and AK(3) absent. All
 certificates, both search engines, the verifier, and one-command reproduction scripts are
-archived at [repository/DOI — TODO, commit-pinned].
+archived at https://github.com/joe-carr-data/ac-certificates (tag v1.0) and permanently at https://doi.org/10.5281/zenodo.21499081 (DOI 10.5281/zenodo.21499081).
 
 ## 1. Introduction
 
@@ -406,8 +405,7 @@ gates; `MANIFEST.json` (full SHA-256 hashes, commands, expected outputs) and `LI
 records including the frozen σ-pilot and the §5 exhaustion records; provenance notes (with SHA-256 hashes) for the
 third-party inputs used by the parsers; the quarantined invalidated artifacts with their
 failure records; and the claims ledger (`RESULTS.md`) documenting every retracted claim and
-its correction. [Repository URL + commit
-pin + DOI: TODO before arXiv submission.]
+its correction. Repository: https://github.com/joe-carr-data/ac-certificates (release tag v1.0); permanent archive: https://doi.org/10.5281/zenodo.21499081 (DOI 10.5281/zenodo.21499081).
 
 **Audit scope for the novelty statement** (as of 2026-07-22): arXiv (2408.15332 v1/v2;
 2606.21611 incl. appendices; 1609.00325), the AC-Solver repository (HEAD and history), its

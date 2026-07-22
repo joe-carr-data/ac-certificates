@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AC-19 membership audit (manuscript §7 TODO; round-5 checklist item).
+AC-19 membership audit (manuscript §8 data-availability).
 
 Checks, under Two-Hump's OWN canonicalizer (canonical_pair_str from their
 released greedy module), which of our named presentations appear in their
