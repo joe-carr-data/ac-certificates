@@ -1,0 +1,58 @@
+{
+ "date": "2026-07-21",
+ "fix": [
+  "clear(auto_denials).",
+  "assign(max_proofs, 1)."
+ ],
+ "prover9": "LADR fork (see prover9/ladr)",
+ "results": [
+  {
+   "name": "sanity_v1_narrow",
+   "verdict": "PROVED",
+   "seconds": 0.02,
+   "budget": 60
+  },
+  {
+   "name": "sanity_v1_widened",
+   "verdict": "PROVED",
+   "seconds": 0.02,
+   "budget": 60
+  },
+  {
+   "name": "sanity_v2enriched_narrow",
+   "verdict": "PROVED",
+   "seconds": 0.02,
+   "budget": 60
+  },
+  {
+   "name": "sanity_v2enriched_widened",
+   "verdict": "PROVED",
+   "seconds": 0.01,
+   "budget": 60
+  },
+  {
+   "name": "seg010_v1",
+   "verdict": "PROVED",
+   "seconds": 0.18,
+   "budget": 60
+  },
+  {
+   "name": "seg040_v1",
+   "verdict": "FAILED",
+   "seconds": 302.64,
+   "budget": 300
+  },
+  {
+   "name": "seg010_v2enriched",
+   "verdict": "PROVED",
+   "seconds": 0.67,
+   "budget": 60
+  },
+  {
+   "name": "seg040_v2enriched",
+   "verdict": "FAILED",
+   "seconds": 304.41,
+   "budget": 300
+  }
+ ]
+}

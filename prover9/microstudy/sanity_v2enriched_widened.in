@@ -1,0 +1,29 @@
+% V2 enriched AC encoding — ms[0]
+% presentation: [[-1, 2, 1, -2, -2], [-1, 2]]
+assign(max_seconds, 60).
+assign(max_megs, 12000).
+clear(auto_denials).
+assign(max_proofs, 1).
+
+
+formulas(assumptions).
+e * x = x.
+x * e = x.
+x' * x = e.
+x * x' = e.
+(x * y) * z = x * (y * z).
+
+P(x,y) -> P(x',y).
+P(x,y) -> P(x,y').
+P(x,y) -> P(x,y * x).
+P(x,y) -> P(x * y,y).
+P(x,y) -> P(x,y * x').
+P(x,y) -> P(x * y',y).
+P(x,y) -> P((z' * x) * z,y).
+P(x,y) -> P(x,(z' * y) * z).
+P(x,y) -> P(y,x).
+end_of_list.
+
+formulas(goals).
+P(a' * (b * (a * (b' * (b')))), a' * (b)) -> P(b,a) | P(a,b) | P(a * (a * (a * (b' * (b' * (b' * (b')))))), a * (b * (a * (b' * (a' * (b')))))).
+end_of_list.

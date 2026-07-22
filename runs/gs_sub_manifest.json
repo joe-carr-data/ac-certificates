@@ -1,0 +1,91 @@
+{
+ "date": "2026-07-21",
+ "acsolverx_commit": "6a12515fe1d95178a483b76d5553266e61122417",
+ "cap_semantics": "strict cap on TOTAL relator length (len(r1)+len(r2) < max_len)",
+ "numba": "real JIT",
+ "runs": [
+  {
+   "target": "orphan_idx0",
+   "r1": "XyyxYYY",
+   "r2": "XyxxyXX",
+   "max_len_TOTAL_strict": 20,
+   "max_nodes": 100000,
+   "solved": true,
+   "supermoves": 0,
+   "nodes_expanded": 1,
+   "seen_states": 1,
+   "wall_seconds": 3.7,
+   "stop_reason": "solved",
+   "path_file": "/Users/jcarr/maths/andrews-curtis/runs/gssub_path_orphan_idx0_cap20.json"
+  },
+  {
+   "target": "orphan_idx0",
+   "r1": "XyyxYYY",
+   "r2": "XyxxyXX",
+   "max_len_TOTAL_strict": 25,
+   "max_nodes": 100000,
+   "solved": true,
+   "supermoves": 0,
+   "nodes_expanded": 1,
+   "seen_states": 1,
+   "wall_seconds": 0.0,
+   "stop_reason": "solved",
+   "path_file": "/Users/jcarr/maths/andrews-curtis/runs/gssub_path_orphan_idx0_cap25.json"
+  },
+  {
+   "target": "orphan_idx1",
+   "r1": "XyyxYYY",
+   "r2": "XyxxYXX",
+   "max_len_TOTAL_strict": 20,
+   "max_nodes": 100000,
+   "solved": true,
+   "supermoves": 0,
+   "nodes_expanded": 1,
+   "seen_states": 1,
+   "wall_seconds": 0.0,
+   "stop_reason": "solved",
+   "path_file": "/Users/jcarr/maths/andrews-curtis/runs/gssub_path_orphan_idx1_cap20.json"
+  },
+  {
+   "target": "orphan_idx1",
+   "r1": "XyyxYYY",
+   "r2": "XyxxYXX",
+   "max_len_TOTAL_strict": 25,
+   "max_nodes": 100000,
+   "solved": true,
+   "supermoves": 0,
+   "nodes_expanded": 1,
+   "seen_states": 1,
+   "wall_seconds": 0.0,
+   "stop_reason": "solved",
+   "path_file": "/Users/jcarr/maths/andrews-curtis/runs/gssub_path_orphan_idx1_cap25.json"
+  },
+  {
+   "target": "symmetric_classical",
+   "r1": "XyyxYYY",
+   "r2": "YxxyXXX",
+   "max_len_TOTAL_strict": 20,
+   "max_nodes": 100000,
+   "solved": false,
+   "supermoves": null,
+   "nodes_expanded": 399,
+   "seen_states": 399,
+   "wall_seconds": 0.4,
+   "stop_reason": "node_budget"
+  },
+  {
+   "target": "symmetric_classical",
+   "r1": "XyyxYYY",
+   "r2": "YxxyXXX",
+   "max_len_TOTAL_strict": 25,
+   "max_nodes": 100000,
+   "solved": true,
+   "supermoves": 14,
+   "nodes_expanded": 1176,
+   "seen_states": 14721,
+   "wall_seconds": 0.3,
+   "stop_reason": "solved",
+   "path_file": "/Users/jcarr/maths/andrews-curtis/runs/gssub_path_symmetric_classical_cap25.json"
+  }
+ ]
+}

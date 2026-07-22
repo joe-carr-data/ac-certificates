@@ -1,0 +1,5 @@
+{"engine":"bn.cpp","cap_exclusive":26,"max_settled":500000,"settled":{"ak":7064,"f3":807},"total_settled":7871,"barrier_reached":19,"exhausted":false,"collision":true,"seconds":0.2,"sides":["ak","f3"],"meet_barrier":19,"path_peak_check":19,"path_states":26,"path_file":"runs/bottleneck_cpp_ak_f3_path.json"}
+{"engine":"bn.cpp","cap_exclusive":25,"max_settled":6000000,"settled":{"ak":1532732,"p16":135892,"p25":168304},"total_settled":1836928,"barrier_reached":24,"exhausted":true,"collision":false,"seconds":38.7}
+{"engine":"bn.cpp","cap_exclusive":26,"max_settled":40000000,"settled":{"ak":5431780,"p16":356836,"p25":424352},"total_settled":6212968,"barrier_reached":25,"exhausted":true,"collision":false,"seconds":148.6}
+{"engine":"bn.cpp","cap_exclusive":27,"max_settled":40000000,"settled":{"ak":10118636,"p16":851836,"p25":2534472},"total_settled":13504944,"barrier_reached":26,"exhausted":true,"collision":false,"seconds":342.0}
+{"engine":"bn.cpp","cap_exclusive":28,"max_settled":40000000,"settled":{"ak":32371868,"p16":1987856,"p25":5640276},"total_settled":40000001,"barrier_reached":27,"exhausted":false,"collision":false,"seconds":1190.9}

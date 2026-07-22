@@ -1,0 +1,394 @@
+{
+ "what": "sigma-factory pilot v1 (FROZEN): 10 shortest cross-label sigma-pairs, both directions",
+ "date": "2026-07-22",
+ "git_head_at_run": "b7bbcf6 (script as committed there; frozen post-hoc with hashes below)",
+ "engine": "Two-Hump GS-Sub greedy (cached-sources/two_hump_greedy.py)",
+ "interpretation": "Engine-relative disconnection: every search exhausted its frontier (nodes == seen < budget) in the graph of canonical states of total length < 26, without contacting the sigma-partner's orbit. This is a bounded negative result, NOT an AC-inequivalence statement. fwd/rev node counts are identical because sigma induces a length-preserving automorphism of the searched graph (rev is redundant).",
+ "hashes": {
+  "two_hump_greedy.py": "eed33fa983d907bc26973a4c43e5727252f15ced7de9911ebf8d73405e60eaf4",
+  "sigma_pilot.py_current": "018d9d1c8a7940186436464071c570be3f81decd0c916179617d59186584377f",
+  "twohump_layout.txt": "73ee25f3b4fbc0ff93ab67a66e9ea5a2436dfb32e236e2fd0c4e96cb9ab6d229"
+ },
+ "records": [
+  {
+   "pair": 0,
+   "dir": "fwd",
+   "start": [
+    "XyyxYYY",
+    "XXXYxYxy"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XyxyxYXX"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 38019,
+   "seen": 38019,
+   "seconds": 16.7
+  },
+  {
+   "pair": 0,
+   "dir": "rev",
+   "start": [
+    "XyyxYYY",
+    "XyxyxYXX"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XXXYxYxy"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 38019,
+   "seen": 38019,
+   "seconds": 10.7
+  },
+  {
+   "pair": 1,
+   "dir": "fwd",
+   "start": [
+    "XyyxYYY",
+    "XXXYxYxY"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XyxyxyXX"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 39096,
+   "seen": 39096,
+   "seconds": 12.1
+  },
+  {
+   "pair": 1,
+   "dir": "rev",
+   "start": [
+    "XyyxYYY",
+    "XyxyxyXX"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XXXYxYxY"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 39096,
+   "seen": 39096,
+   "seconds": 11.9
+  },
+  {
+   "pair": 2,
+   "dir": "fwd",
+   "start": [
+    "XyyxYYY",
+    "XXYxxYXY"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XyxxyXyX"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 38772,
+   "seen": 38772,
+   "seconds": 11.7
+  },
+  {
+   "pair": 2,
+   "dir": "rev",
+   "start": [
+    "XyyxYYY",
+    "XyxxyXyX"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XXYxxYXY"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 38772,
+   "seen": 38772,
+   "seconds": 11.2
+  },
+  {
+   "pair": 3,
+   "dir": "fwd",
+   "start": [
+    "XyyxYYY",
+    "XyxxYXyX"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XXYxxyXY"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 38165,
+   "seen": 38165,
+   "seconds": 10.6
+  },
+  {
+   "pair": 3,
+   "dir": "rev",
+   "start": [
+    "XyyxYYY",
+    "XXYxxyXY"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XyxxYXyX"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 38165,
+   "seen": 38165,
+   "seconds": 11.0
+  },
+  {
+   "pair": 4,
+   "dir": "fwd",
+   "start": [
+    "XyyxYYY",
+    "XyxYxYXX"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XXXYxyxy"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 38772,
+   "seen": 38772,
+   "seconds": 11.5
+  },
+  {
+   "pair": 4,
+   "dir": "rev",
+   "start": [
+    "XyyxYYY",
+    "XXXYxyxy"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XyxYxYXX"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 38772,
+   "seen": 38772,
+   "seconds": 10.7
+  },
+  {
+   "pair": 5,
+   "dir": "fwd",
+   "start": [
+    "XyyxYYY",
+    "XyxYxyXX"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XXXYxyxY"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 38165,
+   "seen": 38165,
+   "seconds": 11.2
+  },
+  {
+   "pair": 5,
+   "dir": "rev",
+   "start": [
+    "XyyxYYY",
+    "XXXYxyxY"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XyxYxyXX"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 38165,
+   "seen": 38165,
+   "seconds": 10.6
+  },
+  {
+   "pair": 6,
+   "dir": "fwd",
+   "start": [
+    "XyyxYYY",
+    "XyxxYYXX"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XXXYxxyy"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 38772,
+   "seen": 38772,
+   "seconds": 10.7
+  },
+  {
+   "pair": 6,
+   "dir": "rev",
+   "start": [
+    "XyyxYYY",
+    "XXXYxxyy"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XyxxYYXX"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 38772,
+   "seen": 38772,
+   "seconds": 11.0
+  },
+  {
+   "pair": 7,
+   "dir": "fwd",
+   "start": [
+    "XyyxYYY",
+    "XyxxyyXX"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XXXYxxYY"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 39096,
+   "seen": 39096,
+   "seconds": 10.7
+  },
+  {
+   "pair": 7,
+   "dir": "rev",
+   "start": [
+    "XyyxYYY",
+    "XXXYxxYY"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XyxxyyXX"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 39096,
+   "seen": 39096,
+   "seconds": 10.6
+  },
+  {
+   "pair": 8,
+   "dir": "fwd",
+   "start": [
+    "XyyxYYY",
+    "XyXXYxxY"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XyxxyXYX"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 38019,
+   "seen": 38019,
+   "seconds": 10.6
+  },
+  {
+   "pair": 8,
+   "dir": "rev",
+   "start": [
+    "XyyxYYY",
+    "XyxxyXYX"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XyXXYxxY"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 38019,
+   "seen": 38019,
+   "seconds": 10.5
+  },
+  {
+   "pair": 9,
+   "dir": "fwd",
+   "start": [
+    "XyyxYYY",
+    "XyXXYxxy"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XyxxYXYX"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 39096,
+   "seen": 39096,
+   "seconds": 10.8
+  },
+  {
+   "pair": 9,
+   "dir": "rev",
+   "start": [
+    "XyyxYYY",
+    "XyxxYXYX"
+   ],
+   "target": [
+    "XyyxYYY",
+    "XyXXYxxy"
+   ],
+   "cap": 26,
+   "budget": 3000000,
+   "hit": false,
+   "supermoves": null,
+   "nodes": 39096,
+   "seen": 39096,
+   "seconds": 11.3
+  }
+ ]
+}

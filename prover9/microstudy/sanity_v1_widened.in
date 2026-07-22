@@ -1,0 +1,27 @@
+% AC-trivializability of ms[0]  (Lisitsa encoding, Zenodo 8267429)
+% presentation: [[-1, 2, 1, -2, -2], [-1, 2]]
+assign(max_seconds, 60).
+assign(max_megs, 12000).
+clear(auto_denials).
+assign(max_proofs, 1).
+
+
+formulas(assumptions).
+% group theory
+e * x = x.
+x * e = x.
+x' * x = e.
+x * x' = e.
+(x * y) * z = x * (y * z).
+
+% AC-move rules
+P(x,y) -> P(x',y).
+P(x,y) -> P(x,y').
+P(x,y) -> P(x,y * x).
+P(x,y) -> P(x * y,y).
+P(x,y) -> P((z' * x) * z,y).
+end_of_list.
+
+formulas(goals).
+P(a' * (b * (a * (b' * (b')))), a' * (b)) -> P(b,a) | P(a,b) | P(a * (a * (a * (b' * (b' * (b' * (b')))))), a * (b * (a * (b' * (a' * (b')))))) | P(a * (b * (a * (b' * (a' * (b'))))), a * (a * (a * (b' * (b' * (b' * (b'))))))).
+end_of_list.

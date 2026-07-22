@@ -1,0 +1,315 @@
+============================== Prover9 ===============================
+Prover9 (64) version 2009-11A, November 2009.
+Process 95466 was started by jcarr on Joseps-MacBook-Pro.local,
+Wed Jul 22 22:56:03 2026
+The command was "./ladr/bin/prover9 -f microstudy/sanity_v1_widened.in".
+============================== end of head ===========================
+
+============================== INPUT =================================
+
+% Reading from file microstudy/sanity_v1_widened.in
+
+assign(max_seconds,60).
+assign(max_megs,12000).
+clear(auto_denials).
+assign(max_proofs,1).
+
+formulas(assumptions).
+e * x = x.
+x * e = x.
+x' * x = e.
+x * x' = e.
+(x * y) * z = x * (y * z).
+P(x,y) -> P(x',y).
+P(x,y) -> P(x,y').
+P(x,y) -> P(x,y * x).
+P(x,y) -> P(x * y,y).
+P(x,y) -> P((z' * x) * z,y).
+end_of_list.
+
+formulas(goals).
+P(a' * (b * (a * (b' * b'))),a' * b) -> P(b,a) | P(a,b) | P(a * (a * (a * (b' * (b' * (b' * b'))))),a * (b * (a * (b' * (a' * b'))))) | P(a * (b * (a * (b' * (a' * b')))),a * (a * (a * (b' * (b' * (b' * b')))))).
+end_of_list.
+
+============================== end of input ==========================
+
+============================== PROCESS NON-CLAUSAL FORMULAS ==========
+
+% Formulas that are not ordinary clauses:
+1 P(x,y) -> P(x',y) # label(non_clause).  [assumption].
+2 P(x,y) -> P(x,y') # label(non_clause).  [assumption].
+3 P(x,y) -> P(x,y * x) # label(non_clause).  [assumption].
+4 P(x,y) -> P(x * y,y) # label(non_clause).  [assumption].
+5 P(x,y) -> P((z' * x) * z,y) # label(non_clause).  [assumption].
+6 P(a' * (b * (a * (b' * b'))),a' * b) -> P(b,a) | P(a,b) | P(a * (a * (a * (b' * (b' * (b' * b'))))),a * (b * (a * (b' * (a' * b'))))) | P(a * (b * (a * (b' * (a' * b')))),a * (a * (a * (b' * (b' * (b' * b')))))) # label(non_clause) # label(goal).  [goal].
+
+============================== end of process non-clausal formulas ===
+
+============================== PROCESS INITIAL CLAUSES ===============
+
+% Clauses before input processing:
+
+formulas(usable).
+end_of_list.
+
+formulas(sos).
+e * x = x.  [assumption].
+x * e = x.  [assumption].
+x' * x = e.  [assumption].
+x * x' = e.  [assumption].
+(x * y) * z = x * (y * z).  [assumption].
+-P(x,y) | P(x',y).  [clausify(1)].
+-P(x,y) | P(x,y').  [clausify(2)].
+-P(x,y) | P(x,y * x).  [clausify(3)].
+-P(x,y) | P(x * y,y).  [clausify(4)].
+-P(x,y) | P((z' * x) * z,y).  [clausify(5)].
+P(a' * (b * (a * (b' * b'))),a' * b).  [deny(6)].
+-P(b,a).  [deny(6)].
+-P(a,b).  [deny(6)].
+-P(a * (a * (a * (b' * (b' * (b' * b'))))),a * (b * (a * (b' * (a' * b'))))).  [deny(6)].
+-P(a * (b * (a * (b' * (a' * b')))),a * (a * (a * (b' * (b' * (b' * b')))))).  [deny(6)].
+end_of_list.
+
+formulas(demodulators).
+end_of_list.
+
+============================== PREDICATE ELIMINATION =================
+
+No predicates eliminated.
+
+============================== end predicate elimination =============
+
+Term ordering decisions:
+Predicate symbol precedence:  predicate_order([ =, P ]).
+Function symbol precedence:  function_order([ b, e, a, *, ' ]).
+After inverse_order: Function symbol precedence:  function_order([ b, e, a, *, ' ]).
+Unfolding symbols: (none).
+
+Auto_inference settings:
+  % set(paramodulation).  % (positive equality literals)
+  % set(hyper_resolution).  % (nonunit Horn with equality)
+    % set(hyper_resolution) -> set(pos_hyper_resolution).
+  % set(neg_ur_resolution).  % (nonunit Horn with equality)
+  % assign(para_lit_limit, 2).  % (nonunit Horn with equality)
+
+Auto_process settings:  (no changes).
+
+kept:      7 e * x = x.  [assumption].
+kept:      8 x * e = x.  [assumption].
+kept:      9 x' * x = e.  [assumption].
+kept:      10 x * x' = e.  [assumption].
+kept:      11 (x * y) * z = x * (y * z).  [assumption].
+kept:      12 -P(x,y) | P(x',y).  [clausify(1)].
+kept:      13 -P(x,y) | P(x,y').  [clausify(2)].
+kept:      14 -P(x,y) | P(x,y * x).  [clausify(3)].
+kept:      15 -P(x,y) | P(x * y,y).  [clausify(4)].
+           16 -P(x,y) | P((z' * x) * z,y).  [clausify(5)].
+kept:      17 -P(x,y) | P(z' * (x * z),y).  [copy(16),rewrite([11(4)])].
+kept:      18 P(a' * (b * (a * (b' * b'))),a' * b).  [deny(6)].
+kept:      19 -P(b,a).  [deny(6)].
+kept:      20 -P(a,b).  [deny(6)].
+kept:      21 -P(a * (a * (a * (b' * (b' * (b' * b'))))),a * (b * (a * (b' * (a' * b'))))).  [deny(6)].
+kept:      22 -P(a * (b * (a * (b' * (a' * b')))),a * (a * (a * (b' * (b' * (b' * b')))))).  [deny(6)].
+
+============================== end of process initial clauses ========
+
+============================== CLAUSES FOR SEARCH ====================
+
+% Clauses after input processing:
+
+formulas(usable).
+end_of_list.
+
+formulas(sos).
+7 e * x = x.  [assumption].
+8 x * e = x.  [assumption].
+9 x' * x = e.  [assumption].
+10 x * x' = e.  [assumption].
+11 (x * y) * z = x * (y * z).  [assumption].
+12 -P(x,y) | P(x',y).  [clausify(1)].
+13 -P(x,y) | P(x,y').  [clausify(2)].
+14 -P(x,y) | P(x,y * x).  [clausify(3)].
+15 -P(x,y) | P(x * y,y).  [clausify(4)].
+17 -P(x,y) | P(z' * (x * z),y).  [copy(16),rewrite([11(4)])].
+18 P(a' * (b * (a * (b' * b'))),a' * b).  [deny(6)].
+19 -P(b,a).  [deny(6)].
+20 -P(a,b).  [deny(6)].
+21 -P(a * (a * (a * (b' * (b' * (b' * b'))))),a * (b * (a * (b' * (a' * b'))))).  [deny(6)].
+22 -P(a * (b * (a * (b' * (a' * b')))),a * (a * (a * (b' * (b' * (b' * b')))))).  [deny(6)].
+end_of_list.
+
+formulas(demodulators).
+7 e * x = x.  [assumption].
+8 x * e = x.  [assumption].
+9 x' * x = e.  [assumption].
+10 x * x' = e.  [assumption].
+11 (x * y) * z = x * (y * z).  [assumption].
+end_of_list.
+
+============================== end of clauses for search =============
+
+============================== SEARCH ================================
+
+% Starting search at 0.00 seconds.
+
+given #1 (I,wt=5): 7 e * x = x.  [assumption].
+
+given #2 (I,wt=5): 8 x * e = x.  [assumption].
+
+given #3 (I,wt=6): 9 x' * x = e.  [assumption].
+
+given #4 (I,wt=6): 10 x * x' = e.  [assumption].
+
+given #5 (I,wt=11): 11 (x * y) * z = x * (y * z).  [assumption].
+
+given #6 (I,wt=7): 12 -P(x,y) | P(x',y).  [clausify(1)].
+
+given #7 (I,wt=7): 13 -P(x,y) | P(x,y').  [clausify(2)].
+
+given #8 (I,wt=8): 14 -P(x,y) | P(x,y * x).  [clausify(3)].
+
+given #9 (I,wt=8): 15 -P(x,y) | P(x * y,y).  [clausify(4)].
+
+given #10 (I,wt=11): 17 -P(x,y) | P(z' * (x * z),y).  [copy(16),rewrite([11(4)])].
+
+given #11 (I,wt=17): 18 P(a' * (b * (a * (b' * b'))),a' * b).  [deny(6)].
+
+given #12 (I,wt=3): 19 -P(b,a).  [deny(6)].
+
+given #13 (I,wt=3): 20 -P(a,b).  [deny(6)].
+
+given #14 (I,wt=32): 21 -P(a * (a * (a * (b' * (b' * (b' * b'))))),a * (b * (a * (b' * (a' * b'))))).  [deny(6)].
+
+given #15 (I,wt=32): 22 -P(a * (b * (a * (b' * (a' * b')))),a * (a * (a * (b' * (b' * (b' * b')))))).  [deny(6)].
+
+given #16 (A,wt=4): 23 e' = e.  [para(9(a,1),8(a,1)),flip(a)].
+
+given #17 (T,wt=8): 24 x' * (x * y) = y.  [para(9(a,1),11(a,1,1)),rewrite([7(2)]),flip(a)].
+
+given #18 (T,wt=5): 32 x'' = x.  [para(9(a,1),24(a,1,2)),rewrite([8(4)])].
+
+given #19 (T,wt=8): 26 x * (x' * y) = y.  [para(10(a,1),11(a,1,1)),rewrite([7(2)]),flip(a)].
+
+given #20 (T,wt=10): 25 x * (y * (x * y)') = e.  [para(11(a,1),10(a,1))].
+
+given #21 (A,wt=22): 27 P(x' * (a' * (b * (a * (b' * (b' * x))))),a' * b).  [hyper(17,a,18,a),rewrite([11(14),11(13),11(12),11(11)])].
+
+given #22 (T,wt=9): 36 x * (y * x)' = y'.  [para(25(a,1),24(a,1,2)),rewrite([8(3)]),flip(a)].
+
+given #23 (T,wt=10): 49 (x * y)' = y' * x'.  [para(36(a,1),24(a,1,2)),flip(a)].
+
+given #24 (T,wt=16): 54 P(b * (b * (a' * (b' * a))),a' * b).  [back_rewrite(31),rewrite([49(13),49(10),49(8),49(6),32(3),32(4),11(6),11(9),11(8),32(12),11(11),11(10),11(9)])].
+
+given #25 (T,wt=11): 56 P(b * (b * a'),a' * b).  [hyper(15,a,54,a),rewrite([11(16),11(15),11(14),11(13),26(12),9(8),8(6)])].
+
+given #26 (A,wt=22): 28 P(a' * (b * (a * (b' * (b' * (a' * b))))),a' * b).  [hyper(15,a,18,a),rewrite([11(17),11(16),11(15),11(14)])].
+
+given #27 (T,wt=11): 62 P(b * (b * a'),b' * a).  [hyper(13,a,56,a),rewrite([49(11),32(11)])].
+
+given #28 (T,wt=12): 63 P(a * (b' * b'),a' * b).  [hyper(12,a,56,a),rewrite([49(7),49(5),32(3),11(7)])].
+
+given #29 (T,wt=12): 71 P(a * (b' * b'),b' * a).  [hyper(12,a,62,a),rewrite([49(7),49(5),32(3),11(7)])].
+
+given #30 (T,wt=16): 58 P(b * (b * (a' * (b' * a))),b' * a).  [hyper(13,a,54,a),rewrite([49(16),32(16)])].
+
+given #31 (A,wt=30): 29 P(a' * (b * (a * (b' * b'))),a' * (b * (a' * (b * (a * (b' * b')))))).  [hyper(14,a,18,a),rewrite([11(29)])].
+
+given #32 (T,wt=16): 59 P(x' * (b * (b * (a' * x))),a' * b).  [hyper(17,a,56,a),rewrite([11(8),11(7)])].
+
+given #33 (T,wt=11): 89 P(a' * (b * b),a' * b).  [para(9(a,1),59(a,1,2,2,2)),rewrite([8(6)])].
+
+given #34 (T,wt=11): 91 P(b * (a' * b),a' * b).  [para(24(a,1),59(a,1))].
+
+given #35 (T,wt=11): 95 P(a' * (b * b),b' * a).  [hyper(13,a,89,a),rewrite([49(11),32(11)])].
+
+given #36 (A,wt=27): 37 P(x' * (y' * (a' * (b * (a * (b' * (b' * (y * x))))))),a' * b).  [hyper(17,a,27,a),rewrite([11(17),11(16),11(15),11(14),11(13),11(12)])].
+
+given #37 (T,wt=8): 104 P(a' * (b * b),b).  [hyper(14,a,95,a),rewrite([11(17),26(16),24(12)])].
+
+given #38 (T,wt=9): 117 P(a' * (b * b),b').  [hyper(13,a,104,a)].
+
+given #39 (T,wt=7): 120 P(a' * b,b').  [hyper(15,a,117,a),rewrite([11(9),11(8),10(7),8(5)])].
+
+given #40 (T,wt=5): 124 P(a',b').  [hyper(15,a,120,a),rewrite([11(7),10(6),8(4)])].
+
+given #41 (A,wt=27): 38 P(x' * (a' * (b * (a * (b' * (b' * (x * (a' * b))))))),a' * b).  [hyper(15,a,27,a),rewrite([11(20),11(19),11(18),11(17),11(16),11(15)])].
+
+given #42 (T,wt=4): 131 P(a',b).  [hyper(13,a,124,a),rewrite([32(5)])].
+-------- Proof 1 -------- 
+
+============================== PROOF =================================
+
+% Proof 1 at 0.00 (+ 0.00) seconds.
+% Length of proof is 38.
+% Level of proof is 15.
+% Maximum clause weight is 18.000.
+% Given clauses 42.
+
+1 P(x,y) -> P(x',y) # label(non_clause).  [assumption].
+2 P(x,y) -> P(x,y') # label(non_clause).  [assumption].
+3 P(x,y) -> P(x,y * x) # label(non_clause).  [assumption].
+4 P(x,y) -> P(x * y,y) # label(non_clause).  [assumption].
+5 P(x,y) -> P((z' * x) * z,y) # label(non_clause).  [assumption].
+6 P(a' * (b * (a * (b' * b'))),a' * b) -> P(b,a) | P(a,b) | P(a * (a * (a * (b' * (b' * (b' * b'))))),a * (b * (a * (b' * (a' * b'))))) | P(a * (b * (a * (b' * (a' * b')))),a * (a * (a * (b' * (b' * (b' * b')))))) # label(non_clause) # label(goal).  [goal].
+7 e * x = x.  [assumption].
+8 x * e = x.  [assumption].
+9 x' * x = e.  [assumption].
+10 x * x' = e.  [assumption].
+11 (x * y) * z = x * (y * z).  [assumption].
+12 -P(x,y) | P(x',y).  [clausify(1)].
+13 -P(x,y) | P(x,y').  [clausify(2)].
+14 -P(x,y) | P(x,y * x).  [clausify(3)].
+15 -P(x,y) | P(x * y,y).  [clausify(4)].
+16 -P(x,y) | P((z' * x) * z,y).  [clausify(5)].
+17 -P(x,y) | P(z' * (x * z),y).  [copy(16),rewrite([11(4)])].
+18 P(a' * (b * (a * (b' * b'))),a' * b).  [deny(6)].
+20 -P(a,b).  [deny(6)].
+24 x' * (x * y) = y.  [para(9(a,1),11(a,1,1)),rewrite([7(2)]),flip(a)].
+25 x * (y * (x * y)') = e.  [para(11(a,1),10(a,1))].
+26 x * (x' * y) = y.  [para(10(a,1),11(a,1,1)),rewrite([7(2)]),flip(a)].
+31 P((a' * (b * (a * (b' * b'))))',a' * b).  [hyper(12,a,18,a)].
+32 x'' = x.  [para(9(a,1),24(a,1,2)),rewrite([8(4)])].
+36 x * (y * x)' = y'.  [para(25(a,1),24(a,1,2)),rewrite([8(3)]),flip(a)].
+49 (x * y)' = y' * x'.  [para(36(a,1),24(a,1,2)),flip(a)].
+54 P(b * (b * (a' * (b' * a))),a' * b).  [back_rewrite(31),rewrite([49(13),49(10),49(8),49(6),32(3),32(4),11(6),11(9),11(8),32(12),11(11),11(10),11(9)])].
+56 P(b * (b * a'),a' * b).  [hyper(15,a,54,a),rewrite([11(16),11(15),11(14),11(13),26(12),9(8),8(6)])].
+59 P(x' * (b * (b * (a' * x))),a' * b).  [hyper(17,a,56,a),rewrite([11(8),11(7)])].
+89 P(a' * (b * b),a' * b).  [para(9(a,1),59(a,1,2,2,2)),rewrite([8(6)])].
+95 P(a' * (b * b),b' * a).  [hyper(13,a,89,a),rewrite([49(11),32(11)])].
+104 P(a' * (b * b),b).  [hyper(14,a,95,a),rewrite([11(17),26(16),24(12)])].
+117 P(a' * (b * b),b').  [hyper(13,a,104,a)].
+120 P(a' * b,b').  [hyper(15,a,117,a),rewrite([11(9),11(8),10(7),8(5)])].
+124 P(a',b').  [hyper(15,a,120,a),rewrite([11(7),10(6),8(4)])].
+131 P(a',b).  [hyper(13,a,124,a),rewrite([32(5)])].
+145 P(a,b).  [hyper(12,a,131,a),rewrite([32(3)])].
+146 $F.  [resolve(145,a,20,a)].
+
+============================== end of proof ==========================
+
+============================== STATISTICS ============================
+
+Given=42. Generated=306. Kept=138. proofs=1.
+Usable=40. Sos=82. Demods=10. Limbo=2, Disabled=28. Hints=0.
+Kept_by_rule=0, Deleted_by_rule=0.
+Forward_subsumed=168. Back_subsumed=0.
+Sos_limit_deleted=0. Sos_displaced=0. Sos_removed=0.
+New_demodulators=18 (0 lex), Back_demodulated=13. Back_unit_deleted=0.
+Demod_attempts=5209. Demod_rewrites=799.
+Res_instance_prunes=0. Para_instance_prunes=0. Basic_paramod_prunes=0.
+Nonunit_fsub_feature_tests=6. Nonunit_bsub_feature_tests=13.
+Megabytes=0.38.
+User_CPU=0.00, System_CPU=0.00, Wall_clock=0.
+
+============================== end of statistics =====================
+
+============================== end of search =========================
+
+THEOREM PROVED
+
+THEOREM PROVED
+
+Exiting with 1 proof.
+
+------ process 95466 exit (max_proofs) ------
+
+Process 95466 exit (max_proofs) Wed Jul 22 22:56:03 2026

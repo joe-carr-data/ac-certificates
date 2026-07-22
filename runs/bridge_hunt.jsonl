@@ -1,0 +1,2 @@
+{"bridge": "3->4", "tag": "sigma-pair-untried", "cap_total": 24, "budget": 3000000, "hit": true, "hit_class": "?", "supermoves": 26, "nodes": 3176, "seen": 67094, "exhausted": false, "seconds": 6.5}
+{"bridge": "1->2", "tag": "between-pair-one-letter", "cap_total": 24, "budget": 3000000, "hit": false, "hit_class": null, "supermoves": null, "nodes": 60900, "seen": 60900, "exhausted": true, "seconds": 15.2}

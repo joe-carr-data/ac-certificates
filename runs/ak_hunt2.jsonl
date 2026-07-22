@@ -1,0 +1,8 @@
+{"form": 2, "cap": 24, "budget": 1500000, "hit": false, "hit_class": null, "supermoves": null, "nodes": 76184, "seen": 76184, "exhausted": true, "seconds": 19.8}
+{"form": 6, "cap": 24, "budget": 1500000, "hit": false, "hit_class": null, "supermoves": null, "nodes": 60900, "seen": 60900, "exhausted": true, "seconds": 15.1}
+{"form": 5, "cap": 24, "budget": 1500000, "hit": false, "hit_class": null, "supermoves": null, "nodes": 76184, "seen": 76184, "exhausted": true, "seconds": 18.6}
+{"form": 2, "cap": 28, "budget": 1500000, "hit": false, "hit_class": null, "supermoves": null, "nodes": 1500000, "seen": 5306875, "exhausted": false, "seconds": 538.6}
+{"form": 1, "cap": 28, "budget": 1500000, "hit": false, "hit_class": null, "supermoves": null, "nodes": 1500000, "seen": 2065183, "exhausted": false, "seconds": 571.3}
+{"form": 6, "cap": 28, "budget": 1500000, "hit": false, "hit_class": null, "supermoves": null, "nodes": 1500000, "seen": 2064702, "exhausted": false, "seconds": 564.4}
+{"form": 5, "cap": 28, "budget": 1500000, "hit": false, "hit_class": null, "supermoves": null, "nodes": 1500000, "seen": 5365329, "exhausted": false, "seconds": 571.9}
+{"form": 2, "cap": 32, "budget": 1500000, "hit": false, "hit_class": null, "supermoves": null, "nodes": 1500000, "seen": 42178970, "exhausted": false, "seconds": 744.8}

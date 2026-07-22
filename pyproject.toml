@@ -1,0 +1,16 @@
+[project]
+name = "ac-certificates"
+version = "1.0.0"
+description = "Machine-checkable equivalence certificates at the length-14 Andrews-Curtis frontier (artifact release)"
+authors = [{ name = "Josep Carreras", email = "joe.carr.data@gmail.com" }]
+license = { text = "MIT" }
+requires-python = ">=3.9"
+
+# Core verification (ac_verify.py, selftest_ac.py, validate_bottleneck.py)
+# has NO dependencies: plain `python3` suffices.
+dependencies = []
+
+[project.optional-dependencies]
+# The discovery/search stack additionally needs (numpy pinned: numba 0.66
+# breaks against numpy >= 2.4):
+search = ["numba>=0.66.0", "numpy<2.4"]

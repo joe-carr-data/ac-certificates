@@ -1,0 +1,42 @@
+{
+ "what": "AC-19 membership audit under their canonical_pair_str",
+ "acsolverx_commit": "6a12515",
+ "paper_solved_count_claim": 125192,
+ "datasets": {
+  "AC19.txt": {
+   "gz_sha256": "e1ad76257a48a7c787ab71f1fa84c8afe098798e8cdff0808d5be0f32e5063ee",
+   "lines": 140535,
+   "distinct_canonical_pairs": 140535
+  },
+  "AC19_extended.txt": {
+   "gz_sha256": "5f100cb1d123e766b7800d173a8072de7c27a1a92ebb052eed09a59fb0816d5d",
+   "lines": 156762,
+   "distinct_canonical_pairs": 156753
+  }
+ },
+ "verdicts": {
+  "AC19.txt": {
+   "u066": true,
+   "u102": true,
+   "P1_classical": false,
+   "P2_holdout_idx1": false,
+   "P3_holdout_idx0": false,
+   "P4": false,
+   "MS3_yx2y": false,
+   "MS3_yinvx2yinv": false,
+   "AK3": false
+  },
+  "AC19_extended.txt": {
+   "u066": true,
+   "u102": true,
+   "P1_classical": false,
+   "P2_holdout_idx1": false,
+   "P3_holdout_idx0": false,
+   "P4": false,
+   "MS3_yx2y": false,
+   "MS3_yinvx2yinv": false,
+   "AK3": false
+  }
+ },
+ "note": "line count vs paper's 125,192 differs; dataset post-dates the paper (versioning documented, hashes recorded). Hard assertions: u066 present in AC19.txt; all six benchmark presentations and AK(3) absent from BOTH releases."
+}

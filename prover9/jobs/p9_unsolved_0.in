@@ -1,0 +1,24 @@
+% AC-trivializability of unsolved[0]  (Lisitsa encoding, Zenodo 8267429)
+% presentation: [[-1, 2, 2, 1, -2, -2, -2], [-1, 2, 1, 1, 2, -1, -1]]
+assign(max_seconds, 259200).
+assign(max_megs, 12000).
+
+formulas(assumptions).
+% group theory
+e * x = x.
+x * e = x.
+x' * x = e.
+x * x' = e.
+(x * y) * z = x * (y * z).
+
+% AC-move rules
+P(x,y) -> P(x',y).
+P(x,y) -> P(x,y').
+P(x,y) -> P(x,y * x).
+P(x,y) -> P(x * y,y).
+P(x,y) -> P((z' * x) * z,y).
+end_of_list.
+
+formulas(goals).
+P(a' * (b * (b * (a * (b' * (b' * (b')))))), a' * (b * (a * (a * (b * (a' * (a'))))))) -> P(b,a) | P(a,b).
+end_of_list.

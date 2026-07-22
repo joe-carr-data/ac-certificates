@@ -1,0 +1,2 @@
+{"start": "idx1", "cap_total_strict": 25, "max_nodes": 10000000, "hit": false, "supermoves": null, "nodes": 135892, "seen": 135892, "seconds": 37.1}
+{"start": "idx0", "cap_total_strict": 25, "max_nodes": 10000000, "hit": false, "supermoves": null, "nodes": 168304, "seen": 168304, "seconds": 46.0}

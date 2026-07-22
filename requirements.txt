@@ -1,0 +1,11 @@
+# OPTIONAL — needed only for the discovery/search stack (sigma_pilot.py,
+# hunt_*.py, ak_hunt*.py, expand_*.py, gs_sub_repro.py), which imports the
+# third-party GS engine (see cached-sources/README.md).
+#
+# Core certificate replay and committed bottleneck-record validation
+# (ac_verify.py, selftest_ac.py, validate_bottleneck.py + certs/) are PURE
+# STANDARD LIBRARY: no installs.
+#
+# numpy is pinned below 2.4: numba 0.66 breaks against numpy >= 2.4.
+numba>=0.66.0
+numpy<2.4

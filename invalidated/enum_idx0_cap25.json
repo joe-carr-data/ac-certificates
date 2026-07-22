@@ -1,0 +1,17 @@
+{
+ "target": "idx0",
+ "cap_total_strict": 25,
+ "component_classes": 2096,
+ "contains_trivial": false,
+ "contains_other_orphan": false,
+ "contains_AK": {
+  "AK(3)": false,
+  "AK(4)": false,
+  "AK(5)": false,
+  "AK(6)": false,
+  "AK(7)": false
+ },
+ "exhausted": true,
+ "seconds": 0.2,
+ "implementation": "independent elementary-closure class-BFS (no Two-Hump code)"
+}
